@@ -5,12 +5,12 @@ using System.Text.Json;
 
 namespace Tests;
 
-public class WebApiTests : IClassFixture<WebApplicationFactory<IApiMarker>>
+public class WebApiTests : IClassFixture<WebApplicationFactory<Program>>
 {
 
     readonly HttpClient _client;
 
-    public WebApiTests(WebApplicationFactory<IApiMarker> factory)
+    public WebApiTests(WebApplicationFactory<Program> factory)
     {
         _client = factory.CreateClient();
     }
@@ -62,7 +62,7 @@ public class WebApiTests : IClassFixture<WebApplicationFactory<IApiMarker>>
 
        var results = json.RootElement
        .EnumerateArray()
-       .Select(e => e.TryGetProperty("TemprtureC" , out _));
+       .Select(e => e.TryGetProperty("TemperatureC" , out _));
 
        Assert.DoesNotContain(false,results);
 
