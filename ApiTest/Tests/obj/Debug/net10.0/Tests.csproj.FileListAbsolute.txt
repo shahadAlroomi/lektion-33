@@ -419,3 +419,4 @@ C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\Tests\obj\Debug\net10.
 C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\Tests\obj\Debug\net10.0\Tests.pdb
 C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\Tests\obj\Debug\net10.0\Tests.genruntimeconfig.cache
 C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\Tests\obj\Debug\net10.0\ref\Tests.dll
+C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\Tests\obj\Debug\net10.0\Tests.sourcelink.json

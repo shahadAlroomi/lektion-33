@@ -31,3 +31,4 @@ C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\WebApi\obj\Debug\net10
 C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\WebApi\obj\Debug\net10.0\WebApi.pdb
 C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\WebApi\obj\Debug\net10.0\WebApi.genruntimeconfig.cache
 C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\WebApi\obj\Debug\net10.0\ref\WebApi.dll
+C:\Users\shaha\Documents\Svut2025\oop2\lektion 33\ApiTest\WebApi\obj\Debug\net10.0\WebApi.sourcelink.json
